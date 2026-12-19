@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Homework 9</title>
+    <style>
+      .result-text {
+        margin-top: 16px;
+        padding: 16px 20px;
+        line-height: 1.75;
+        font-size: 15px;
+        color: #e2e8f0;
+        background: rgba(15, 23, 42, 0.72);
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        border-left: 3px solid #60a5fa;
+        border-radius: 10px;
+      }
+
+      .result-text strong {
+        color: #93c5fd;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hw-wrapper">
+      <header class="hw-header">
+        <h1 class="hw-heading">Домашня робота <span>№9</span></h1>
+      </header>
+      <script>
+        //1. Користувач вводить кількість елементів. Створити масив, що складається з вказаної кількості елементів заповнених нулями.
+        const userEl = parseInt(prompt(`Введіть кількість елементів:`));
+        const newArr = new Array(userEl).fill(0);
+        document.write(`${newArr}`);
+
+        //2. Користувач вводить кількість елементів. Створити масив, у якому перша половина заповнена 1 - цями, а друга заповнена 7 - ками.
+        //const userEl = parseInt(prompt(`Введіть кількість елементів:`));
+        //const halfOfArrayLength = Math.floor(userEl / 2);
+        //const newArr = new Array(userEl)
+        //  .fill(1, 0, halfOfArrayLength)
+        //  .fill(7, halfOfArrayLength);
+        //document.write(`${newArr}`);
+
+        //3. Користувач вводить кількість елементів.Створити масив, у якому перші 5 елементів заповнені 1 - цями, а інші до кінця масиву заповнені 7 - ками.
+        //const userEl = parseInt(prompt(`Введіть кількість елементів:`));
+        //const newArr = new Array(userEl).fill(7);
+        //newArr.fill(1, 0, 5);
+        //document.write(`${newArr}`);
+
+        ///// ----------   Тут використати цикл for..of  -----------
+
+        //4.Дано масив елементів.Вивести на екран елементи, що більші за 100
+        //const array = [5, 250, 152, 89, 78, 69, 569, 125, 100, 102];
+        //for (let elem of array) {
+        //if (elem > 100);
+        //document.write(`${elem}<br>`);
+        //}
+
+        //5.Дано масив елементів.Знайти добуток додатних елементів
+        // const array = [-5, 250, 152, 89, -78, 69, 569, 125, 100, -102];
+        // let positiveProduct = 1;
+        // let hasPositive = false;
+
+        // for (const item of array) {
+        //   if (item > 0) {
+        //     positiveProduct *= item;
+        //     hasPositive = true;
+        //   }
+        // }
+
+        // const res = hasPositive
+        //   ? `${positiveProduct}`
+        //   : "Додатних елементів немає";
+        // document.write(
+        //   `<p class="result-text">Добуток додатних елементів: <strong>${res}</strong></p>`,
+        // );
+
+        //======= Тут використовуйте, що хочете для розв’язання (але бажано використовувати спеціальні методи масивів)==================
+
+        //6.Дано масив елементів.Усі елементи, які більші за перший елемент помножити на 2
+        // const array = [11, 4, 8, 6, 7, 1, 5, 23, 45];
+        // array.forEach((element, index, baseArrRef) => {
+        //   if (element > baseArrRef[0]) baseArrRef[index] = element * 2;
+        // });
+        // document.write(`<p class="result-text">${array}</p>`);
+
+        //7.Дано масив цін.Змінити цей масив так, що на ціни товарів, які більші за 1000 грн.дати 30 % знижки.
+        // const prices = [450, 1200, 999, 2500, 1000, 3400, 150];
+        // prices.forEach((element, index, baseArrRef) => {
+        //   if (element > 1000)
+        //     baseArrRef[index] = parseFloat((element * 0.7).toFixed(2));
+        // });
+        // document.write(
+        //   `<p class="result-text">Ціни після знижки: ${prices}</p>`,
+        // );
+
+        //8. Дано масив номерів авто.Сформувати новий масив тих, які починаються на «А»
+        // const carNumbers = [
+        //   "AA1234BB",
+        //   "BC5678AK",
+        //   "AI9012EH",
+        //   "KA3456MH",
+        //   "AX7890OP",
+        // ];
+        // const newCarNumbersWithA = carNumbers.filter(
+        //   (element) => element[0] === "A",
+        // );
+        // document.write(`<p class="result-text">${newCarNumbersWithA}</p>`);
+
+        //9. Дано масив імен.Сформувати масив з перших літер цих імен.
+        // const names = ["Олена", "Андрій", "Марія", "Іван", "Софія"];
+        // const newNames = names.map((item) => item[0]);
+        // document.write(`<p class="result-text">${newNames}</p>`);
+
+        //10. Дано масив цін у грн.Податок складає 20 %.Сформувати масив, який буде містити величину сплаченого податку у грн.
+        // const prices = [100, 250, 1200, 500, 3400];
+        // const taxRate = 0.2;
+        // const taxAmounts = prices.map((element) => element * taxRate);
+        // document.write(`<p class="result-text">${taxAmounts}</p>`);
+      </script>
+    </div>
+  </body>
+</html>
